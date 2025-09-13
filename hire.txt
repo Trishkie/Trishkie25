@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donna Mae V. Tambis | Virtual Assistant Portfolio</title>
+  <style>
+    :root {
+      --primary: #4A90E2;
+      --secondary: #f39c12;
+      --bg-light: #f5f7fa;
+      --text-dark: #2c3e50;
+      --text-light: #7f8c8d;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      position: relative;
+    }
+    header h1 {
+      font-size: 2.2em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1em;
+      opacity: 0.95;
+    }
+    nav {
+      margin-top: 20px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav li {
+      margin: 8px 15px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffeaa7;
+    }
+    /* Hamburger Button */
+    .menu-toggle {
+      display: none;
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 28px;
+      cursor: pointer;
+    }
+    /* Download Button */
+    .resume-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: white;
+      color: var(--primary);
+      border-radius: 25px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .resume-btn:hover {
+      background: #ffeaa7;
+      color: #2c3e50;
+    }
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: var(--primary);
+      margin-bottom: 20px;
+      font-size: 1.8em;
+      border-left: 5px solid var(--secondary);
+      padding-left: 10px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
+      transition: transform 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .resume-item h3 {
+      color: var(--secondary);
+      margin-bottom: 5px;
+    }
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+    .contact-info p {
+      margin: 5px 0;
+    }
+    .profile-pic {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid white;
+      margin-bottom: 15px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    /* Responsive Styles */
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        background: rgba(0, 0, 0, 0.85);
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        width: 200px;
+        border-radius: 8px;
+        padding: 15px;
+      }
+      nav ul.active {
+        display: flex;
+      }
+      nav li {
+        margin: 10px 0;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      header h1 {
+        font-size: 1.6em;
+      }
+      header p {
+        font-size: 1em;
+      }
+      section {
+        padding: 40px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="your-photo.jpg" alt="Profile Picture" class="profile-pic">
+    <h1>Donna Mae V. Tambis</h1>
+    <p>🌟 General Virtual Assistant | Sales Associate | Data Entry | QA 🌟</p>
+    <p>📍 Quezon City, Philippines</p>
+
+    <!-- Download Resume Button -->
+    <a href="Donna-Mae-Tambis-VA.pdf" class="resume-btn" download>📄 Download Resume</a>
+
+    <!-- Hamburger Menu -->
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <nav>
+      <ul id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>Experienced virtual assistant with a proven record in administrative support, calendar management, and data accuracy. Skilled in handling client onboarding, sales, and task management to help businesses stay organized and efficient.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Work Experience</h2>
+    <div class="card resume-item">
+      <h3>Data Entry / GHL (Part-Time)</h3>
+      <p><strong>My Oil Sticker Company (US-Based)</strong> | March 2025 – Present</p>
+      <ul>
+        <li>Organized data and supported onboarding processes.</li>
+        <li>Set up automations and managed workflows.</li>
+        <li>Provided customer support for smooth client setup.</li>
+      </ul>
+    </div>
+    <div class="card resume-item">
+      <h3>Sales Associate</h3>
+      <p><strong>Majestic Ham</strong> | April 2018 – June 2025</p>
+      <ul>
+        <li>Connected customers with premium ham selections for events.</li>
+        <li>Delivered personalized product recommendations.</li>
+        <li>Contributed to exceeding sales and satisfaction goals.</li>
+      </ul>
+    </div>
+    <div class="card resume-item">
+      <h3>Encoder / Quality Assurance</h3>
+      <p><strong>Sony Services</strong> | Aug 2017 – Jan 2018</p>
+      <ul>
+        <li>Performed accurate data entry and verification.</li>
+        <li>Monitored quality standards and compliance.</li>
+        <li>Proposed process improvements for efficiency.</li>
+      </ul>
+    </div>
+    <div class="card resume-item">
+      <h3>Saleslady</h3>
+      <p><strong>FBT III Trading</strong> | Nov 2009 – May 2017</p>
+      <ul>
+        <li>Sold prepaid cards, accessories, and gadgets.</li>
+        <li>Assisted customers and maintained relationships.</li>
+        <li>Helped achieve company sales targets.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills & Expertise</h2>
+    <div class="card">
+      <ul>
+        <li>Virtual Assistance & Administrative Support</li>
+        <li>Data Entry & Accuracy Verification</li>
+        <li>Google Docs, Sheets, Microsoft Office</li>
+        <li>Social Media Management</li>
+        <li>Sales & Customer Service</li>
+        <li>Time Management & Organization</li>
+        <li>Attention to Detail & Work Ethic</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <p><strong>Diploma in Information Technology</strong> | Advance Central College (2007–2009)</p>
+      <p><strong>Antique National School</strong> | 2003–2007</p>
+      <p><strong>Atabay Elementary School</strong> | 1997–2003</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card contact-info">
+      <p>📧 <a href="mailto:dmtambis25@yahoo.com">dmtambis25@yahoo.com</a></p>
+      <p>📱 +63 927 044 9419</p>
+      <p>🌍 LinkedIn: <a href="#">linkedin.com/in/donnatambis</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Donna Mae V. Tambis | Portfolio Website</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('menu').classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>
